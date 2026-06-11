@@ -1,0 +1,40 @@
+Cookey: Recipe Manager
+
+Meal Planner & Cookbook
+
+
+
+Save recipes, plan meals, and track your cooking progress—all in one simple app.
+
+
+Cookey is your private cookbook — a personal space to collect recipes, journal your cooking, and prepare for every meal.
+
+BUILD YOUR RECIPE BOOK
+• Create dishes with detailed ingredients, step-by-step instructions, and seasoning notes
+• Organize recipes by category and cuisine (Chinese, Japanese, Italian, and more)
+• Attach tutorial links from YouTube, Bilibili, TikTok, and other platforms
+• Add photos to capture how each dish looks and evolves
+
+JOURNAL YOUR COOKING
+• Log every cook with the date, rating, photos, and personal reflections
+• Write down key insights — the little discoveries that make a dish better next time
+• Browse your cooking timeline to see how far you've come
+• Multiple chef profiles for families who cook together
+
+PLAN MEALS, SHOP SMARTER
+• Build a daily menu from your recipe collection
+• Auto-generate a shopping list grouped by ingredient type
+• Fridge search: pick what you have, find what you can make
+• Copy and share your list with one tap
+
+KEEP IT SAFE
+• iCloud sync across all your Apple devices
+• Full backup & restore with compact ZIP archives
+• Export beautiful PDF cookbooks to print or gift
+
+MAKE IT YOURS
+• Elegant themes: Morandi Green, Black Gold, Midnight Indigo
+• Bilingual: English & Simplified Chinese
+• Customizable ingredient, seasoning, and prep method libraries
+
+Your recipes tell your story. Keep them in Cookey.
